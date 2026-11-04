@@ -1,5 +1,6 @@
 export class CredentialImageRegistry {
   static images = new Map([
+    ['60f03d14-d15c-11f1-b341-cbf59feb2873', '/assets/credentials/udacity-data-scientist.png'],
     ['f3357bee-cd6a-11f1-8e57-af708f98066f', '/assets/credentials/udacity-data-analyst.svg'],
     ['fe6d913c-cd64-11f1-a2f6-9f197f889d6c', '/assets/credentials/udacity-tq-physical-ai.svg'],
     ['a42c4332-35ac-47e7-b437-99037b692bf8', '/assets/credentials/accenture-agentic-ai.png'],

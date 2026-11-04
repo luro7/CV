@@ -305,6 +305,13 @@
   ],
   "certifications": [
     {
+      "title": "Data Scientist",
+      "institution": "Udacity",
+      "date": "Oct 2026",
+      "image": "/assets/credentials/udacity-data-scientist.png",
+      "credentialUrl": "https://www.udacity.com/certificate/e/60f03d14-d15c-11f1-b341-cbf59feb2873"
+    },
+    {
       "title": "Data Analyst",
       "institution": "Udacity",
       "date": "Oct 2026",

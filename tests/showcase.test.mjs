@@ -11,17 +11,22 @@ const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
 test('Udacity certificates appear first and link to their official verification pages', () => {
   const site = JSON.parse(readFileSync(resolve(root, 'content/site.json'), 'utf8'));
   const html = render(site);
-  const firstTwo = site.certifications.slice(0, 2);
-  assert.deepEqual(firstTwo.map(item => item.title), ['Data Analyst', 'TQ Physical AI']);
-  for (const item of firstTwo) {
+  const firstThree = site.certifications.slice(0, 3);
+  assert.deepEqual(firstThree.map(item => item.title), ['Data Scientist', 'Data Analyst', 'TQ Physical AI']);
+  assert.deepEqual(firstThree.map(item => item.credentialUrl), [
+    'https://www.udacity.com/certificate/e/60f03d14-d15c-11f1-b341-cbf59feb2873',
+    'https://www.udacity.com/certificate/e/f3357bee-cd6a-11f1-8e57-af708f98066f',
+    'https://www.udacity.com/certificate/e/fe6d913c-cd64-11f1-a2f6-9f197f889d6c'
+  ]);
+  for (const item of firstThree) {
     assert.equal(item.institution, 'Udacity');
     assert.match(item.credentialUrl, /^https:\/\/www\.udacity\.com\/certificate\/e\/[a-f0-9-]+$/);
-    assert.match(item.image, /udacity-[a-z-]+\.svg$/);
+    assert.match(item.image, /udacity-[a-z-]+\.(?:svg|png)$/);
     assert.ok(existsSync(resolve(root, 'public', '.' + item.image)));
     assert.ok(html.includes('href="' + item.credentialUrl + '"'));
     assert.ok(html.includes('src="' + item.image + '"'));
   }
-  assert.equal((html.match(/data-credential-provider="udacity"/g) || []).length, 2);
+  assert.equal((html.match(/data-credential-provider="udacity"/g) || []).length, 3);
   assert.ok(html.indexOf('data-credential-provider="udacity"') < html.indexOf('data-credential-provider="skillsoft"'));
 });
 

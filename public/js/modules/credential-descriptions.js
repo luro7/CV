@@ -1,5 +1,6 @@
 const descriptions = {
   en: new Map([
+    ['60f03d14-d15c-11f1-b341-cbf59feb2873', 'Verified completion of the Udacity Data Scientist Nanodegree program.'],
     ['f3357bee-cd6a-11f1-8e57-af708f98066f', 'Verified completion of the Udacity Data Analyst Nanodegree program.'],
     ['fe6d913c-cd64-11f1-a2f6-9f197f889d6c', 'Verified completion of the Udacity TQ Physical AI course.'],
     ['a42c4332-35ac-47e7-b437-99037b692bf8', 'Applies agentic AI concepts to practical business and technology scenarios.'],
@@ -12,6 +13,7 @@ const descriptions = {
     ['e76f6824-61cc-43d2-9624-b6799e3620d2', 'Reviews the OWASP Top 10 web-application security risks.']
   ]),
   es: new Map([
+    ['60f03d14-d15c-11f1-b341-cbf59feb2873', 'Certificado de finalización del Nanodegree Data Scientist de Udacity.'],
     ['f3357bee-cd6a-11f1-8e57-af708f98066f', 'Certificado de finalización del Nanodegree Data Analyst de Udacity.'],
     ['fe6d913c-cd64-11f1-a2f6-9f197f889d6c', 'Certificado de finalización del curso TQ Physical AI de Udacity.'],
     ['a42c4332-35ac-47e7-b437-99037b692bf8', 'Aplica conceptos de IA agéntica a escenarios prácticos de negocio y tecnología.'],
