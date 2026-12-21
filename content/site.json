@@ -5,7 +5,7 @@
   "cvPortrait": "/assets/lucas-rosat-portrait.png",
   "title": "Data Engineering Analyst | SQL Development | Business Intelligence (BI) | AI Automation",
   "description": "Lucas Rosat is a Data Engineering Analyst and AI Automation Engineer with experience in SQL Server, Business Intelligence (BI), ETL development, data modeling, Power BI Paginated Reports, Generative AI and process automation.",
-  "intro": "I am a Data Engineering Analyst and AI Automation Engineer specializing in SQL development, Business Intelligence (BI), ETL and data integration, enterprise reporting, Generative AI, and process automation.",
+  "intro": "At Accenture, I build SQL Server data pipelines and Power BI reports. I also develop AI agents that help engineers review SQL, investigate incidents and document processes.",
   "expertise": [
     {
       "title": "Data engineering",
@@ -63,15 +63,12 @@
       "role": "Data Engineering Analyst",
       "date": "Dec 2022 — Present",
       "current": true,
+      "focusAreas": ["Data modeling & ETL", "SQL & reporting", "AI & automation", "Production & quality"],
       "points": [
-        "Design and build end-to-end ETL processes from scratch, including extraction, transformation, validation, data integration and automated processing across enterprise systems.",
-        "Design SQL Server database structures and data models for ETL solutions, defining tables, relationships and business rules to support reliable data processing.",
-        "Develop, troubleshoot and optimize complex T-SQL queries, Stored Procedures and reporting datasets, applying SQL performance tuning to improve reliability and efficiency.",
-        "Develop and maintain Business Intelligence and enterprise reporting solutions using Power BI Paginated Reports (RDL), SQL-based datasets and existing reporting models.",
-        "Design and develop AI agents with Microsoft Copilot to support SQL development, technical analysis, troubleshooting, requirements understanding, process documentation and engineering workflows.",
-        "Apply AI-assisted development and Power Automate to reduce repetitive tasks, accelerate debugging and code analysis, and optimize technical and business workflows.",
-        "Support production data integrations, scheduled ETL jobs, deployment and enterprise operations using technologies including SSIS, Azure Data Factory, BMC Control-M and Azure DevOps.",
-        "Collaborate with functional, development and testing teams to translate requirements into technical solutions, define acceptance criteria, validate end-to-end behavior and resolve complex data issues."
+        "I design SQL Server data models and build ETL pipelines that extract, validate and integrate data across enterprise systems.",
+        "I optimize T-SQL queries and stored procedures, and build datasets for Power BI paginated reports (RDL).",
+        "I build Microsoft Copilot agents for SQL analysis, troubleshooting and documentation, and automate recurring tasks with Power Automate.",
+        "I support scheduled jobs and deployments with SSIS, Azure Data Factory, Control-M and Azure DevOps. I work with functional and QA teams to define acceptance criteria and validate integrations."
       ],
       "tools": [
         "Microsoft Copilot Enterprise",
@@ -388,7 +385,7 @@
     "In addition to Data Engineering and Business Intelligence, I actively work with Generative AI and AI-driven automation. I have designed and developed multiple AI agents using Microsoft Copilot to support technical analysis, SQL development, troubleshooting, requirements understanding, process documentation and day-to-day engineering activities.",
     "I use Power Automate, Microsoft Copilot and other AI and automation technologies to improve development workflows, reduce repetitive work, accelerate problem-solving and make technical and business processes more efficient.",
     "My Business Intelligence experience includes Power BI Paginated Reports (RDL), SQL-based datasets, data analysis and existing reporting models. I also work with Azure DevOps, BMC Control-M and Microsoft development technologies to support enterprise reporting, production systems and business operations. My background in Systems Analysis, programming, algorithms, databases and software development helps me quickly adapt to new technologies and programming languages.",
-    "I am interested in opportunities across Data Engineering, SQL Development, Business Intelligence, Reporting, Data Integration, AI Automation and related technology fields, where I can build practical enterprise solutions that improve business processes and engineering productivity."
+    "I’m interested in data engineering, business intelligence and AI automation roles."
   ],
   "siteUrl": "https://lucasrosat.pages.dev",
   "engineering": [

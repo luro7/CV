@@ -124,7 +124,7 @@ for (const [name, documentHtml] of [['en', html], ['es', spanishHtml]]) {
   assert(documentHtml.includes('class="project-lightbox-link"'), name + ': project gallery library triggers are missing');
   assert(documentHtml.includes('data-gallery="manos-a-la-obra"'), name + ': project gallery images must be grouped per project');
   assert(!documentHtml.includes('href="/projects/') && !documentHtml.includes('href="/es/projects/'), name + ': gallery must not create project URLs');
-  assert(documentHtml.includes('AI-assisted projects'), name + ': projects are missing from the generated CV');
+  assert(documentHtml.includes(name === 'es' ? '<h2>Proyectos con IA</h2>' : '<h2>AI-assisted projects</h2>'), name + ': projects are missing from the generated CV');
   assert(!/github\.com\/luro7\/(manosalaobra|DisplayConductor|my-flight-android|sound-mixer)/i.test(documentHtml), name + ': private repository URL exposed');
   assert(documentHtml.includes('class="print-cv" hidden'), name + ': dedicated CV print content is missing');
   assert.equal((documentHtml.match(/class="certification-card"/g) || []).length, site.certifications.length, name + ': all credentials should appear on the page');

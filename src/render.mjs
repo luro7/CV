@@ -101,7 +101,11 @@ export function render(site, { language = 'en', translations = {} } = {}) {
       roles: roles.map(item => template('cards/experience', {
         ...localizedObject(item, t),
         tools: tags(item.tools, t),
-        points: tags(item.points, t),
+        points: item.points.map((point, index) => {
+          const area = item.focusAreas?.[index];
+          const label = area ? '<strong>' + escapeHtml(t(area)) + '</strong>' : '';
+          return '<li>' + label + escapeHtml(t(point)) + '</li>';
+        }).join(''),
         toolData: escapeHtml(item.tools.join('|')),
         experienceId: escapeHtml(item.id),
         openState: item.current ? 'open' : '',
@@ -273,7 +277,7 @@ export function render(site, { language = 'en', translations = {} } = {}) {
       headline: escapeHtml(site.title.split(' | ').map(t).join(' | ')),
       linkedin: escapeHtml(site.linkedin.replace(/^https:\/\/(www\.)?/, '')),
       linkedinUrl: escapeHtml(site.linkedin),
-      summary: paragraphs([site.intro, site.about[1], site.about[2]], t),
+      summary: paragraphs([site.intro], t),
       printExpertise,
       printExperience,
       projectsIntro: escapeHtml(t(site.projectsIntro)),
