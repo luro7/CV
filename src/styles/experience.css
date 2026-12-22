@@ -1,0 +1,14 @@
+.experience-section { background: var(--bg); }
+.career-index > .eyebrow { display: none; }
+.career-index a { background: var(--paper); border-radius: 12px; padding: 1rem; }
+.career-index a[aria-current] { background: var(--interactive-accent-soft); border-color: var(--interactive-accent); }
+.career-company { border: 0; border-radius: var(--radius); box-shadow: 0 8px 32px #0a245609; }
+.career-company-heading { background: var(--night); color: white; }
+.career-company-heading h3 { color: white; }
+.career-period { color: var(--mint); }
+.responsibilities > li { border-left: 2px solid var(--interactive-accent); padding-left: 1rem; }
+@media (min-width: 960px) {
+  .career-layout { grid-template-columns: minmax(200px, 21%) minmax(0, 1fr); gap: 2rem; }
+  .career-index { position: sticky; top: 6rem; align-self: start; grid-template-columns: 1fr; }
+  .career-link-copy strong { font-size: 1.1rem; }
+}

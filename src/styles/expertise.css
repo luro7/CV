@@ -1,0 +1,2 @@
+.capability-map-shell { background: var(--paper); border-radius: var(--radius); padding: clamp(.6rem, 2vw, 2rem); }
+.capability-inspector { border-left: 3px solid var(--interactive-accent); padding-left: 1.2rem; }

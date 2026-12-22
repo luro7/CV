@@ -1,0 +1,2 @@
+.education-ledger, .languages { padding: clamp(1rem, 3vw, 2rem); background: var(--paper); border-radius: var(--radius); }
+.certification-grid { gap: 1.25rem; }

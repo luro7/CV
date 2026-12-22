@@ -1,0 +1,33 @@
+:root {
+  --rail: 0px;
+  --bg: #f6f7fb;
+  --ink: #101933;
+  --muted: #485572;
+  --line: #d6ddeb;
+  --interactive-accent: #304ad6;
+  --interactive-accent-soft: #e7edff;
+  --night: #091532;
+  --mint: #62efce;
+  --gutter: max(5vw, (100vw - 1240px) / 2);
+  --radius: 22px;
+}
+[data-theme=dark] {
+  --bg: #091122;
+  --paper: #111e35;
+  --ink: #f3f7ff;
+  --muted: #b6c6e2;
+  --line: #2c405f;
+  --interactive-accent: #76ecd7;
+  --interactive-accent-soft: #153648;
+}
+body { background: var(--bg); color: var(--ink); font-family: Inter, Arial, sans-serif; }
+main { margin: 0; }
+main::before { display: none; }
+.wrap { width: min(90%, 1240px); margin-inline: auto; }
+.section { padding-block: clamp(3rem, 6vw, 6rem); border: 0; }
+.section-heading { display: flex; flex-direction: column; align-items: start; gap: .75rem; padding: 0; border: 0; margin-bottom: 2rem; }
+.section-heading .eyebrow { color: var(--interactive-accent); display: flex; gap: .7rem; align-items: center; }
+.section-heading .eyebrow::before { content: ''; width: 2rem; height: 2px; background: currentColor; }
+.section-heading h2 { font-size: clamp(2rem, 4vw, 3.7rem); line-height: 1.05; letter-spacing: -.055em; font-weight: 700; }
+.section-heading h2 span { color: var(--interactive-accent); }
+.section, .career-company, #home { scroll-margin-top: 5rem; }

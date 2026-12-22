@@ -1,6 +1,14 @@
 <section class="hero wrap" id="home" aria-labelledby="hero-title" data-engineering-label="profile.render()">
   <div class="document-meta"><span>RÉSUMÉ</span><span>Professional profile</span></div>
   <div class="hero-identity">
+    <details class="location-preview">
+      <summary><span aria-hidden="true">⌖</span> {{location}}</summary>
+      <div class="location-window" role="region" aria-label="Location">
+        <div class="location-window-header"><span>Location</span><button type="button" data-location-close aria-label="Close">×</button></div>
+        <iframe class="location-map" data-map-src="{{mapsEmbedUrl}}" title="{{location}}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="location-window-body"><a href="{{mapsUrl}}" target="_blank" rel="noopener noreferrer">{{location}}<span class="sr-only"> (opens in a new tab)</span></a></div>
+      </div>
+    </details>
     <h1 id="hero-title">Lucas Rosat<span>.</span></h1>
     <p class="hero-role">{{heroRoleContent}}</p>
   </div>

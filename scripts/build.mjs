@@ -1,3 +1,4 @@
+import { buildStyles } from './styles.mjs';
 import { readFileSync, mkdirSync, cpSync, writeFileSync, rmSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
@@ -23,6 +24,7 @@ export function build() {
   mkdirSync(output, { recursive: true });
   mkdirSync(resolve(output, 'es'), { recursive: true });
   cpSync(resolve(root, 'public'), output, { recursive: true });
+  buildStyles(root, output);
 
   writeFileSync(resolve(output, 'js/translations.js'), 'export default ' + JSON.stringify(translations) + ';\n');
   writeFileSync(resolve(output, 'js/site-data.js'), 'export default ' + JSON.stringify({

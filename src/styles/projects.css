@@ -1,0 +1,5 @@
+.projects-section { background: var(--night); color: white; }
+.projects-section .section-heading :is(h2,span,.eyebrow) { color: white; }
+.projects-section .section-heading :is(h2 span,.eyebrow) { color: var(--mint); }
+.projects-section .projects-intro { color: #c9d7ef; margin-bottom: 2rem; }
+.project-card { background: var(--paper); color: var(--ink); border-radius: var(--radius); padding: clamp(1rem,2vw,2rem); }

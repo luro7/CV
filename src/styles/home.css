@@ -1,0 +1,33 @@
+#home {
+  width: 100%; max-width: none; display: block;
+  padding: clamp(3rem, 6vw, 6rem) var(--gutter);
+  background: radial-gradient(ellipse at 94% 45%, #1b3981, transparent 52%), var(--night);
+  color: white;
+}
+#home::before {
+  display: block; content: ''; position: absolute; inset: 0 0 0 52%;
+  background: url('/assets/flow.svg') center right / contain no-repeat;
+  pointer-events: none; z-index: -1;
+}
+.document-meta, .hero-focus, .hero-pipeline { display: none; }
+.hero-identity, .hero-profile { display: block; width: 55%; margin: 0; padding: 0; border: 0; }
+.hero-identity h1 { color: white; font-size: clamp(3rem, 7.9vw, 7rem); line-height: 1; letter-spacing: -.075em; margin: 0 0 1.25rem; }
+.hero-identity h1 span, .hero-role strong { color: var(--mint); }
+.hero-role strong { font-size: clamp(1.2rem, 2vw, 1.8rem); letter-spacing: -.025em; }
+.hero-role, .hero-intro, .hero-intro p, .profile-details, .profile-details summary, .profile-details-body p { color: #c9d7ef; font-size: 1rem; line-height: 1.65; }
+.hero-intro { margin: 1.25rem 0; max-width: 60ch; }
+.hero-actions { margin: 1.8rem 0 0; gap: .8rem; }
+.hero-actions a, .hero-actions button { border-radius: 10px; }
+.hero-actions .linkedin-button { background: #3056da; color: white; }
+.hero-actions .download-button { color: var(--night); background: var(--mint); border-color: transparent; }
+.hero-actions :is(a,button):hover { color: var(--night); background: white; }
+@media (max-width: 800px) {
+  .hero-identity, .hero-profile { width: 100%; }
+  #home::before { inset: 0 0 0 30%; opacity: .15; }
+  .hero-identity h1 { font-size: 13vw; }
+}
+.hero-role { text-align: left; }
+.profile-details summary { width: fit-content; }
+.profile-details summary::after { color: var(--mint); }
+.location-preview summary { color: #bed1ee; font: .82rem/1.5 monospace; padding: 0 0 1rem; width: fit-content; }
+.location-window { color: var(--ink); }
